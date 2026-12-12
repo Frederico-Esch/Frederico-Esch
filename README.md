@@ -6,13 +6,15 @@ This is my profile, here you'll find a bit about me, things I am currently worki
 
 I'm a software developer, who's finishing his undergrad in Mechatronic Eng.
 Three things that have been a staple in my life are Programming, Doctor Who and Comics.
-Currently working on two/three personal projects:
-- One/Two Related to organizing my comic collection
-- One Related to audio processing
+At the time I'm focusing my energies on my internship, but I have a couple of unfinished projects:
+- One Related to audio processing;
+- A tool for interacting with DBUS using an ESP32;
+- Other smaller embedded projects;
+- A plotting tool in C using raylib (planning to move it to OpenGL) that I'm using for my thesis.
 
-I'm also looking into raylib 6.0, and into making an rss-feed reader, they are not priorities, just stuff that I look into from time to time.
+I'm also looking into raylib 6.0 and revisiting systems control theory and systems modelling.
 
-I've paused the work I was doing into FTP and dbus, cause all the storage in my ~trashy~ home-server has died, and so I have no reason to continue working on them until I can get my hands on a new HD/SSD.
+I've finished what I was doing with FTP, but plan to revisit the protocol when my home-server is back online, and once it's there I can migrate the projects that are running locally on my machine to it.
 
 
 ### Socials
@@ -23,8 +25,8 @@ I've paused the work I was doing into FTP and dbus, cause all the storage in my 
 
 ## Professional
 
-- Currently working for "PSV Engenharia de Sistemas", mainly on C# Server Backends, IHM, and Digital Twins;
-- Undergraduate student in Mechatronics Eng. at UFSJ.t
+- Doing an internship at WEG, in the Project Management department for hydro-generation;
+- Undergraduate student in Mechatronics Eng. at UFSJ.
 
 ## ToolBox 🧰
 
